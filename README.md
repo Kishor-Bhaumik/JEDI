@@ -167,6 +167,7 @@ points of the 639M-parameter teacher's 70.0 mIoU.
 
 ---
 
+<!--
 ## Citation
 
 If you use this code, please cite:
@@ -179,6 +180,7 @@ If you use this code, please cite:
   year      = {2026}
 }
 ```
+-->
 
 <!-- TODO: update with final publication details (volume/pages/DOI) once available -->
 
