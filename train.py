@@ -1,21 +1,4 @@
-"""
-Two-stage knowledge distillation: I-JEPA teacher  ->  SegFormer student.
 
-Stage 1 - Encoder distillation
-    Train student encoder + projection head to match teacher last_hidden_state (MSE).
-    Saves: <save_dir>/stage1_student.pt
-
-Stage 2 - Joint finetuning  (checks for stage1 checkpoint first)
-    Loss = alpha·L_seg  +  beta·L_KD_output  +  gamma·L_KD_feature
-    Saves best model by test loss: <save_dir>/stage2_best.pt
-
-Student backbone: nvidia/mit-b{0,1,2}  (--segformer_variant b0 / b1 / b2)
-  B0 ~3.7M  |  B1 ~13.7M  |  B2 ~24.7M
-
-SegFormer uses its native all-MLP decoder head for segmentation logits.
-For feature KD the last encoder stage is flattened and projected to the
-teacher hidden dimension (1280 for ViT-H/16).
-"""
 
 import os
 import math
