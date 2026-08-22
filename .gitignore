@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Checkpoints / large artifacts (not distributed via this repo)
+models/
+*.pt
+*.ckpt
+*.pth
+
+# Data (not distributed via this repo)
+data/
+*.npy
+
+# Environment
+.env
+venv/
+.venv/
+
+# OS
+.DS_Store
