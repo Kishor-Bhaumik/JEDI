@@ -41,7 +41,7 @@ the teacher, its decoder, and the alignment module are discarded.
 
 ## Repository Contents
 
-This repository contains the **training and evaluation code** only.
+This repository contains the **training and evaluation code** of JEDI.
 
 ```
 JEDI/
@@ -70,14 +70,11 @@ libraries, including:
 
 - Python 3.9+
 - PyTorch
-- 🤗 Transformers (`IJepaModel`, `SegformerForSemanticSegmentation`)
+- Transformers (`IJepaModel`, `SegformerForSemanticSegmentation`)
 - torchmetrics
 - NumPy
 - tqdm
 
-No `requirements.txt` is provided; install the above (and any
-transitive dependencies reported at runtime) in your environment before
-running the script.
 
 ---
 
@@ -124,6 +121,7 @@ python3 train.py \
   --device_id 0
 ```
 
+<!--
 ### Key arguments
 
 | Argument | Description | Default |
@@ -167,7 +165,7 @@ points of the 639M-parameter teacher's 70.0 mIoU.
 
 ---
 
-<!--
+
 ## Citation
 
 If you use this code, please cite:
