@@ -1,2 +1,2 @@
-Place the architecture figure here as: architecture.png
-(referenced by README.md)
+architecture.png
+
